@@ -1,0 +1,25 @@
+[project]
+name = "word2vec-and-tfidf"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas>=2.3.3",
+    "onem_news",
+    "nfcorpus",
+    "core",
+    "pandas-stubs==2.3.2.250926",
+    "rank-bm25>=0.2.2",
+    "fastparquet>=2024.11.0",
+]
+
+[tool.uv.workspace]
+members = [
+    "packages/*",
+]
+
+[tool.uv.sources]
+onem_news = { workspace = true }
+nfcorpus = { workspace = true }
+core = { workspace = true }

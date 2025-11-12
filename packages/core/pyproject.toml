@@ -1,0 +1,12 @@
+[project]
+name = "core"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "gensim>=4.4.0",
+    "matplotlib>=3.10.7",
+    "scikit-learn>=1.7.2",
+    "spacy>=3.8.7",
+]
